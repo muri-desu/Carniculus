@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<HeadTypeDef>
+	<defName>Average</defName><!-- mama head -->
+		<graphicPath>Things/Pawn/Mama/Heads/Average</graphicPath>
+		<gender>Female</gender>
+</HeadTypeDef>
+
+<HeadTypeDef>
+	<defName>Average_Male</defName>
+		<graphicPath>Things/Pawn/Mama/Heads/AverageM</graphicPath>
+		<gender>Male</gender>
+</HeadTypeDef>
+
+<HeadTypeDef>
+	<defName>Female_Head1</defName>
+		<graphicPath>Things/Pawn/Carni/Heads/Female_Head_A</graphicPath>
+		<gender>Female</gender>
+</HeadTypeDef>
+
+<HeadTypeDef>
+	<defName>Female_Head2</defName>
+		<graphicPath>Things/Pawn/Carni/Heads/Female_Head_B</graphicPath>
+		<gender>Female</gender>
+</HeadTypeDef>
+
+<HeadTypeDef>
+	<defName>Female_Head3</defName>
+		<graphicPath>Things/Pawn/Carni/Heads/Female_Head_C</graphicPath>
+		<gender>Female</gender>
+</HeadTypeDef>
+
+<HeadTypeDef>
+	<defName>Male_Head1</defName>
+		<graphicPath>Things/Pawn/Carni/Heads/Male_Head_A</graphicPath>
+		<gender>Male</gender>
+</HeadTypeDef>
+
+<HeadTypeDef>
+	<defName>Male_Head2</defName>
+		<graphicPath>Things/Pawn/Carni/Heads/Male_Head_B</graphicPath>
+		<gender>Male</gender>
+</HeadTypeDef>
+
+<HeadTypeDef>
+	<defName>Male_Head3</defName>
+		<graphicPath>Things/Pawn/Carni/Heads/Male_Head_C</graphicPath>
+		<gender>Male</gender>
+</HeadTypeDef>
+
+</Defs>

@@ -1,0 +1,613 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<ThingCategoryDef>
+	<defName>CarniHeadgear</defName>
+	<label>carniculus' headgears</label>
+	<parent>CarniApparel</parent>
+</ThingCategoryDef>
+
+<ThingCategoryDef>
+	<defName>CarniMamaHeadgear</defName>
+	<label>mama's headgears</label>
+	<parent>CarniMamaApparel</parent>
+</ThingCategoryDef>
+
+
+<ThingDef Name="Carni_HatBase" ParentName="HatBase" Abstract="True">
+	<techLevel>Medieval</techLevel>
+	<recipeMaker>
+		<recipeUsers>
+			<li>HandTailoringBench</li>
+			<li>ElectricTailoringBench</li>
+			<li>CarniWorkBench</li>
+		</recipeUsers>
+			<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+			<workSkill>Crafting</workSkill>
+			<effectWorking>Tailor</effectWorking>
+			<soundWorking>Recipe_Tailor</soundWorking>
+			<unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+	</recipeMaker>
+	<apparel>
+		<countsAsClothingForNudity>false</countsAsClothingForNudity>
+		<tags>
+			<li>CarniApparel</li>
+		</tags>
+	</apparel>
+	<thingCategories>
+		<li>CarniHeadgear</li>
+	</thingCategories>
+	<tradeability>Sellable</tradeability>
+	<tradeTags>
+		<li>Carni_Apparel</li>
+	</tradeTags>
+</ThingDef>
+
+<ThingDef Name="CarniMama_HatBase" ParentName="HatBase" Abstract="True">
+	<techLevel>Medieval</techLevel>
+	<recipeMaker>
+		<recipeUsers>
+			<li>HandTailoringBench</li>
+			<li>ElectricTailoringBench</li>
+			<li>CarniWorkBench</li>
+		</recipeUsers>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<workSkill>Crafting</workSkill>
+		<effectWorking>Tailor</effectWorking>
+		<soundWorking>Recipe_Tailor</soundWorking>
+		<unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+	</recipeMaker>
+	<apparel>
+		<developmentalStageFilter>Child, Adult</developmentalStageFilter>
+		<tags>
+			<li>CarniMamaApparel</li>
+		</tags>
+	</apparel>
+	<colorGenerator Class="ColorGenerator_Options">
+	<options>
+		<li>
+			<weight>10</weight>
+			<only>(255,255,255)</only>
+		</li>
+	</options>
+	</colorGenerator>
+	<thingCategories>
+		<li>CarniMamaHeadgear</li>
+	</thingCategories>
+	<tradeTags>
+		<li>Carni_Apparel</li>
+	</tradeTags>
+</ThingDef>
+
+
+<ThingDef ParentName="Carni_HatBase"><!-- フード -->
+	<defName>Apparel_CarniHood</defName>
+		<label>carni hood</label>
+		<description>simple headgear that hides a scary face. Maybe you can make human friends easily now.</description>
+		<recipeMaker>
+			<recipeUsers>
+				<li>CraftingSpot</li>
+			</recipeUsers>
+		</recipeMaker>
+
+	<graphicData>
+		<texPath>Things/Apparel/Hats/CarniHood</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+		<drawSize>(1, 1)</drawSize>
+	</graphicData>
+
+	<statBases>
+		<WorkToMake>4000</WorkToMake>
+		<MaxHitPoints>150</MaxHitPoints>
+		<Mass>0.5</Mass>
+		<StuffEffectMultiplierArmor>0.4</StuffEffectMultiplierArmor>
+		<StuffEffectMultiplierInsulation_Cold>0.75</StuffEffectMultiplierInsulation_Cold>
+		<StuffEffectMultiplierInsulation_Heat>0.75</StuffEffectMultiplierInsulation_Heat>
+		<EquipDelay>1.0</EquipDelay>
+	</statBases>
+
+	<stuffCategories>
+		<li>Fabric</li>
+		<li>Leathery</li>
+	</stuffCategories>
+	<costStuffCount>45</costStuffCount>
+
+	<equippedStatOffsets>
+		<EatingSpeed>-0.02</EatingSpeed>
+		<PawnBeauty>0.5</PawnBeauty>
+		<SocialImpact>0.1</SocialImpact>
+	</equippedStatOffsets>
+
+	<apparel>
+		<bodyPartGroups>
+			<li>UpperHead</li>
+			<li>Neck</li>
+			<li>Shoulders</li>
+		</bodyPartGroups>
+		<layers>
+			<li>Overhead</li>
+		</layers>
+		<wornGraphicPath>Things/Apparel/Hats/CarniHood</wornGraphicPath>
+		<tags>
+			<li>Butcher</li>
+		</tags>
+	<developmentalStageFilter>Adult</developmentalStageFilter>
+	</apparel>
+		<colorGenerator Class="ColorGenerator_StandardApparel" />
+</ThingDef>
+
+<ThingDef ParentName="Carni_HatBase"><!-- 革マスク -->
+	<defName>Apparel_CarniLeatherMask</defName>
+		<label>leather mask</label>
+		<description>Gas masks made of thick leather.</description>
+
+	<graphicData>
+		<texPath>Things/Apparel/Hats/LeatherMask</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+		<shaderType>CutoutComplex</shaderType>
+	</graphicData>
+
+	<statBases>
+		<WorkToMake>5500</WorkToMake>
+		<MaxHitPoints>175</MaxHitPoints>
+		<Mass>1</Mass>
+		<StuffEffectMultiplierArmor>0.7</StuffEffectMultiplierArmor>
+		<StuffEffectMultiplierInsulation_Cold>0.5</StuffEffectMultiplierInsulation_Cold>
+		<StuffEffectMultiplierInsulation_Heat>0.5</StuffEffectMultiplierInsulation_Heat>
+		<EquipDelay>1.5</EquipDelay>
+	</statBases>
+
+	<stuffCategories>
+		<li>Leathery</li>
+	</stuffCategories>
+	<costStuffCount>75</costStuffCount>
+
+	<equippedStatOffsets>
+		<EatingSpeed>-0.05</EatingSpeed>
+		<PawnBeauty>0.5</PawnBeauty>
+		<ToxicEnvironmentResistance>1.0</ToxicEnvironmentResistance>
+	</equippedStatOffsets>
+
+	<apparel>
+		<bodyPartGroups>
+			<li>UpperHead</li>
+			<li>Neck</li>
+		</bodyPartGroups>
+		<layers>
+			<li>Overhead</li>
+		</layers>
+	<wornGraphicPath>Things/Apparel/Hats/LeatherMask</wornGraphicPath>
+		<useWornGraphicMask>true</useWornGraphicMask>
+		<immuneToToxGasExposure>true</immuneToToxGasExposure>
+	</apparel>
+	<colorGenerator Class="ColorGenerator_Options">
+	<options>
+		<li>
+			<weight>10</weight>
+			<only>(255,255,255)</only>
+		</li>
+	</options>
+	</colorGenerator>
+</ThingDef>
+
+<!-- ママ頭装備 -->
+<ThingDef ParentName="CarniMama_HatBase"><!-- メガネ -->
+	<defName>Apparel_MamaGlasses</defName>
+		<label>mama's glasses</label>
+		<description>Mama's thick glasses.</description>
+		<techLevel>Industrial</techLevel>
+		<smeltable>true</smeltable>
+
+	<graphicData>
+		<texPath>Things/Apparel/Mama/Glasses</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+	</graphicData>
+
+	<statBases>
+		<WorkToMake>4000</WorkToMake>
+		<MaxHitPoints>2000</MaxHitPoints>
+		<Mass>0.05</Mass>
+		<EquipDelay>0.5</EquipDelay>
+	</statBases>
+
+	<costList>
+		<Steel>15</Steel>
+	</costList>
+
+	<equippedStatOffsets>
+		<ResearchSpeed>0.1</ResearchSpeed>
+		<MedicalTendSpeed>0.05</MedicalTendSpeed>
+		<MedicalTendQuality>0.05</MedicalTendQuality>
+	</equippedStatOffsets>
+
+	<apparel>
+		<bodyPartGroups>
+			<li>UpperHead</li>
+		</bodyPartGroups>
+		<layers>
+			<li>Megane</li>
+		</layers>
+	<wornGraphicPath>Things/Apparel/Mama/Glasses</wornGraphicPath>
+		<useWornGraphicMask>true</useWornGraphicMask>
+	<renderSkipFlags>
+		<li>None</li>
+	</renderSkipFlags>
+	<drawData>
+		<dataNorth>
+			<layer>-3</layer>
+		</dataNorth>
+	</drawData>
+	<forceEyesVisibleForRotations>
+		<li>1</li>
+		<li>2</li>
+		<li>3</li>
+	</forceEyesVisibleForRotations>
+	<tags>
+		<li>mama_nun</li>
+		<li>mama_police</li>
+		<li>mama_maid</li>
+		<li>mama_dr</li>
+	</tags>
+	</apparel>
+</ThingDef>
+
+<ThingDef ParentName="CarniMama_HatBase"><!-- 全頭マスク -->
+	<defName>Apparel_MamaZentaiMask</defName>
+		<label>mama's zentai mask</label>
+		<description>A full cover hood mask for mama.</description>
+		<techLevel>Industrial</techLevel>
+
+	<graphicData>
+		<texPath>Things/Apparel/Mama/ZentaiMask</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+		<shaderType>CutoutComplex</shaderType>
+	</graphicData>
+
+	<statBases>
+		<WorkToMake>4000</WorkToMake>
+		<MaxHitPoints>2500</MaxHitPoints>
+		<Mass>0.1</Mass>
+		<StuffEffectMultiplierArmor>1</StuffEffectMultiplierArmor>
+		<StuffEffectMultiplierInsulation_Cold>1</StuffEffectMultiplierInsulation_Cold>
+		<StuffEffectMultiplierInsulation_Heat>0.9</StuffEffectMultiplierInsulation_Heat>
+		<EquipDelay>0.75</EquipDelay>
+	</statBases>
+
+	<stuffCategories>
+		<li>Fabric</li>
+	</stuffCategories>
+	<costStuffCount>50</costStuffCount>
+
+	<equippedStatOffsets>
+		<SocialImpact>-0.1</SocialImpact>
+		<SexAbility MayRequire="rjw.sexperience">0.15</SexAbility>
+	</equippedStatOffsets>
+
+	<apparel>
+		<bodyPartGroups>
+			<li>FullHead</li>
+		</bodyPartGroups>
+		<layers>
+			<li>Megane</li>
+		</layers>
+		<wornGraphicPath>Things/Apparel/Mama/ZentaiMask</wornGraphicPath>
+		<useWornGraphicMask>true</useWornGraphicMask>
+		<tags>
+			<li>Mama_combat</li>
+		</tags>
+		<canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+		<canBeGeneratedToSatisfyToxicEnvironmentResistance>false</canBeGeneratedToSatisfyToxicEnvironmentResistance>
+		<developmentalStageFilter Inherit="False">Adult</developmentalStageFilter>
+		<drawData>
+			<dataNorth>
+				<layer>-4</layer>
+			</dataNorth>
+		</drawData>
+	</apparel>
+	<colorGenerator Class="ColorGenerator_Options">
+	<options>
+		<li>
+			<weight>10</weight>
+			<only>(255,255,255)</only>
+		</li>
+	</options>
+	</colorGenerator>
+</ThingDef>
+
+<ThingDef ParentName="CarniMama_HatBase"><!-- ガスマスク -->
+	<defName>Apparel_MamaGasmask</defName>
+		<label>mama's gasmask</label>
+		<description>protects against poisonous gases and airborne dust.</description>
+		<smeltable>true</smeltable>
+
+	<graphicData>
+		<texPath>Things/Apparel/Mama/Gasmask</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+		<drawSize>(1.4, 1.4)</drawSize>
+	</graphicData>
+
+	<statBases>
+		<WorkToMake>6000</WorkToMake>
+		<MaxHitPoints>200</MaxHitPoints>
+		<Mass>0.4</Mass>
+		<StuffEffectMultiplierArmor>0.7</StuffEffectMultiplierArmor>
+		<StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+		<StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+		<EquipDelay>2</EquipDelay>
+	</statBases>
+
+	<stuffCategories>
+		<li>Leathery</li>
+	</stuffCategories>
+	<costStuffCount>35</costStuffCount>
+	<costList>
+		<Steel>15</Steel>
+		<ComponentIndustrial>1</ComponentIndustrial>
+	</costList>
+
+	<equippedStatOffsets>
+		<ToxicEnvironmentResistance>1.0</ToxicEnvironmentResistance>
+	</equippedStatOffsets>
+
+	<thingCategories Inherit="False">
+		<li>Headgear</li>
+	</thingCategories>
+
+	<apparel>
+		<bodyPartGroups>
+			<li>Teeth</li>
+		</bodyPartGroups>
+	<wornGraphicPath>Things/Apparel/Mama/Gasmask</wornGraphicPath>
+		<useWornGraphicMask>true</useWornGraphicMask>
+	<immuneToToxGasExposure>true</immuneToToxGasExposure>
+	<renderSkipFlags>
+		<li>None</li>
+	</renderSkipFlags>
+	<drawData>
+		<dataNorth>
+			<layer>-4</layer>
+		</dataNorth>
+	</drawData>
+	<layers>
+		<li>Overhead</li>
+	</layers>
+	<forceEyesVisibleForRotations>
+		<li>1</li>
+		<li>2</li>
+		<li>3</li>
+	</forceEyesVisibleForRotations>
+	<tags>
+		<li>mama_police</li>
+		<li>mama_maid</li>
+	</tags>
+	</apparel>
+</ThingDef>
+
+<ThingDef ParentName="CarniMama_HatBase"><!-- 修道女頭 -->
+	<defName>Apparel_MamaNunHead</defName>
+		<label>mama's veil</label>
+		<description>mama's devotee veil.</description>
+
+	<graphicData>
+		<texPath>Things/Apparel/Mama/NunHead</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+	</graphicData>
+
+	<statBases>
+		<WorkToMake>6000</WorkToMake>
+		<MaxHitPoints>150</MaxHitPoints>
+		<Mass>0.1</Mass>
+		<StuffEffectMultiplierArmor>0.4</StuffEffectMultiplierArmor>
+		<StuffEffectMultiplierInsulation_Cold>0.45</StuffEffectMultiplierInsulation_Cold>
+		<StuffEffectMultiplierInsulation_Heat>0.45</StuffEffectMultiplierInsulation_Heat>
+		<EquipDelay>0.8</EquipDelay>
+	</statBases>
+
+	<stuffCategories>
+		<li>Fabric</li>
+		<li>Leathery</li>
+	</stuffCategories>
+	<costStuffCount>45</costStuffCount>
+
+	<equippedStatOffsets>
+		<PawnBeauty>0.25</PawnBeauty>
+		<SocialImpact>0.1</SocialImpact>
+	</equippedStatOffsets>
+
+	<apparel>
+		<bodyPartGroups>
+			<li>UpperHead</li>
+			<li>Neck</li>
+			<li>Shoulders</li>
+		</bodyPartGroups>
+		<drawData>
+			<dataNorth>
+				<layer>75</layer>
+			</dataNorth>
+		</drawData>
+		<layers>
+			<li>Overhead</li>
+		</layers>
+		<wornGraphicPath>Things/Apparel/Mama/NunHead</wornGraphicPath>
+		<useWornGraphicMask>true</useWornGraphicMask>
+	<tags>
+		<li>mama_nun</li>
+	</tags>
+	</apparel>
+</ThingDef>
+
+<ThingDef ParentName="CarniMama_HatBase"><!-- メイド頭 -->
+	<defName>Apparel_MamaMaidHead</defName>
+		<label>mama's brim</label>
+		<description>mama's maid head dress.</description>
+
+	<graphicData>
+		<texPath>Things/Apparel/Mama/MaidHead</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+	</graphicData>
+
+	<statBases>
+		<WorkToMake>4000</WorkToMake>
+		<MaxHitPoints>120</MaxHitPoints>
+		<Mass>0.1</Mass>
+		<StuffEffectMultiplierArmor>0.4</StuffEffectMultiplierArmor>
+		<StuffEffectMultiplierInsulation_Cold>0.1</StuffEffectMultiplierInsulation_Cold>
+		<StuffEffectMultiplierInsulation_Heat>0.25</StuffEffectMultiplierInsulation_Heat>
+		<EquipDelay>1.0</EquipDelay>
+	</statBases>
+
+	<stuffCategories>
+		<li>Fabric</li>
+		<li>Leathery</li>
+	</stuffCategories>
+	<costStuffCount>45</costStuffCount>
+
+	<equippedStatOffsets>
+		<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">0.15</SlaveSuppressionOffset>
+		<PawnBeauty>0.25</PawnBeauty>
+		<GeneralLaborSpeed>0.05</GeneralLaborSpeed>
+	</equippedStatOffsets>
+
+	<apparel>
+		<bodyPartGroups>
+			<li>UpperHead</li>
+		</bodyPartGroups>
+		<layers>
+			<li>Overhead</li>
+		</layers>
+	<wornGraphicPath>Things/Apparel/Mama/MaidHead</wornGraphicPath>
+		<useWornGraphicMask>true</useWornGraphicMask>
+	<tags>
+		<li>mama_maid</li>
+	</tags>
+	</apparel>
+</ThingDef>
+
+<ThingDef ParentName="CarniMama_HatBase"><!-- 看守頭 -->
+	<defName>Apparel_MamaWardenCap</defName>
+		<label>mama's warden cap</label>
+		<description>mama's warden cap.</description>
+		<techLevel>Industrial</techLevel>
+
+	<graphicData>
+		<texPath>Things/Apparel/Mama/WardenCap</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+		<drawSize>(1.2, 1.2)</drawSize>
+	</graphicData>
+
+	<statBases>
+		<WorkToMake>4000</WorkToMake>
+		<MaxHitPoints>120</MaxHitPoints>
+		<Mass>0.1</Mass>
+		<StuffEffectMultiplierArmor>0.1</StuffEffectMultiplierArmor>
+		<StuffEffectMultiplierInsulation_Cold>0.1</StuffEffectMultiplierInsulation_Cold>
+		<StuffEffectMultiplierInsulation_Heat>0.15</StuffEffectMultiplierInsulation_Heat>
+		<EquipDelay>0.7</EquipDelay>
+	</statBases>
+
+	<stuffCategories>
+		<li>Fabric</li>
+		<li>Leathery</li>
+	</stuffCategories>
+	<costStuffCount>35</costStuffCount>
+
+	<equippedStatOffsets>
+		<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.1</SlaveSuppressionOffset>
+		<PawnBeauty>0.1</PawnBeauty>
+		<NegotiationAbility>0.25</NegotiationAbility>
+		<ArrestSuccessChance>0.25</ArrestSuccessChance>
+	</equippedStatOffsets>
+
+	<apparel>
+		<bodyPartGroups>
+			<li>UpperHead</li>
+		</bodyPartGroups>
+		<layers>
+			<li>Overhead</li>
+		</layers>
+	<wornGraphicPath>Things/Apparel/Mama/WardenCap</wornGraphicPath>
+		<useWornGraphicMask>true</useWornGraphicMask>
+	<tags>
+		<li>mama_police</li>
+	</tags>
+	</apparel>
+</ThingDef>
+
+<ThingDef ParentName="ArmorHelmetMakeableBase">
+	<defName>Apparel_MamaArmorMet</defName>
+		<label>mama's power armor helmet</label>
+		<description>power armor helmet.</description>
+	<techLevel>Spacer</techLevel>
+	<recipeMaker>
+		<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+		<researchPrerequisite>PoweredArmor</researchPrerequisite>
+		<skillRequirements>
+			<Crafting>7</Crafting>
+		</skillRequirements>
+		<recipeUsers Inherit="False">
+			<li>FabricationBench</li>
+			<li>CarniWorkBench</li>
+		</recipeUsers>
+	</recipeMaker>
+	<graphicData>
+		<texPath>Things/Apparel/Mama/MamaArmorMet</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+	</graphicData>
+	<uiIconScale>1.25</uiIconScale>
+	<statBases>
+		<WorkToMake>21000</WorkToMake>
+		<MaxHitPoints>150</MaxHitPoints>
+		<Mass>1.5</Mass>
+		<Flammability>0.4</Flammability>
+		<StuffEffectMultiplierArmor>0.75</StuffEffectMultiplierArmor>
+		<Insulation_Cold>4</Insulation_Cold>
+		<Insulation_Heat>2</Insulation_Heat>
+		<EquipDelay>4</EquipDelay>
+	</statBases>
+	<equippedStatOffsets>
+		<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.1</SlaveSuppressionOffset>
+	</equippedStatOffsets>
+	<smeltable>true</smeltable>
+	<costList>
+		<ComponentSpacer>2</ComponentSpacer>
+		<Neutroamine>2</Neutroamine>
+	</costList>
+	<stuffCategories>
+		<li>Metallic</li>
+	</stuffCategories>
+	<costStuffCount>70</costStuffCount>
+	<apparel>
+		<bodyPartGroups>
+			<li>FullHead</li>
+		</bodyPartGroups>
+		<wornGraphicPath>Things/Apparel/Mama/MamaArmorMet</wornGraphicPath>
+		<useWornGraphicMask>true</useWornGraphicMask>
+		<immuneToToxGasExposure>true</immuneToToxGasExposure>
+		<layers>
+			<li>Overhead</li>
+		</layers>
+		<defaultOutfitTags>
+			<li>Mama_combat</li>
+		</defaultOutfitTags>
+		<useDeflectMetalEffect>true</useDeflectMetalEffect>
+		<forceEyesVisibleForRotations>
+			<li>1</li>
+			<li>2</li>
+			<li>3</li>
+		</forceEyesVisibleForRotations>
+		<tags>
+			<li>CarniMamaApparel</li>
+			<li MayRequire="kentington.saveourship2">EVA</li>
+		</tags>
+	</apparel>
+	<thingCategories>
+		<li>CarniMamaHeadgear</li>
+	</thingCategories>
+	<tradeTags>
+		<li>Carni_Apparel</li>
+		<li>HiTechArmor</li>
+		<li>Armor</li>
+	</tradeTags>
+  </ThingDef>
+
+</Defs>

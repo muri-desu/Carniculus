@@ -1,0 +1,11 @@
+/Users/mshima/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Carniculus/1.7/Assemblies/Carni_NoBabyThirst.dll
+/Users/mshima/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Carniculus/1.7/Assemblies/Carni_NoBabyThirst.pdb
+/Users/mshima/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Carniculus/1.7/Source/obj/Debug/Carni_NoBabyThirst.csproj.AssemblyReference.cache
+/Users/mshima/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Carniculus/1.7/Source/obj/Debug/Carni_NoBabyThirst.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mshima/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Carniculus/1.7/Source/obj/Debug/Carni_NoBabyThirst.AssemblyInfoInputs.cache
+/Users/mshima/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Carniculus/1.7/Source/obj/Debug/Carni_NoBabyThirst.AssemblyInfo.cs
+/Users/mshima/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Carniculus/1.7/Source/obj/Debug/Carni_NoBabyThirst.csproj.CoreCompileInputs.cache
+/Users/mshima/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Carniculus/1.7/Source/obj/Debug/Carni_NoBabyThirst.dll
+/Users/mshima/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Carniculus/1.7/Source/obj/Debug/refint/Carni_NoBabyThirst.dll
+/Users/mshima/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Carniculus/1.7/Source/obj/Debug/Carni_NoBabyThirst.pdb
+/Users/mshima/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Carniculus/1.7/Source/obj/Debug/ref/Carni_NoBabyThirst.dll

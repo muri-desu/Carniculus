@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+<PawnKindDef Name="MamaPawnKindBase" Abstract="True">
+	<race>Alien_CarniMama</race>
+	<apparelIgnoreSeasons>false</apparelIgnoreSeasons>
+	<backstoryCryptosleepCommonality>0</backstoryCryptosleepCommonality>
+	<combatPower>40</combatPower>
+	<initialWillRange>1~3</initialWillRange>
+	<initialResistanceRange>10~20</initialResistanceRange>
+	<apparelMoney>1000~2000</apparelMoney>
+	<techHediffsMoney>1000~3000</techHediffsMoney>
+	<techHediffsChance>0.2</techHediffsChance>
+	<techHediffsTags>
+		<li>Advanced</li>
+		<li>ImplantEmpireRoyal</li>
+		<li>ImplantEmpireCommon</li>
+	</techHediffsTags>
+		<xenotypeSet>
+			<xenotypeChances>
+				<Baseliner MayRequire="Ludeon.RimWorld.Biotech">999</Baseliner>
+			</xenotypeChances>
+		</xenotypeSet>
+	<!--<startingHediffs>
+		<li>
+			<bodypart>CarniMama_Tentacles</bodypart>
+			<def>Hediff_MamaGrowth</def>
+		</li>
+	</startingHediffs>-->
+</PawnKindDef>
+
+<!-- Player -->
+<PawnKindDef Name="CarniMamaColonist" ParentName="MamaPawnKindBase">
+	<defName>CarniMama_colonist</defName>
+	<label>mama</label>
+	<defaultFactionType>CarniPlayerFaction</defaultFactionType>
+	<apparelAllowHeadgearChance>0</apparelAllowHeadgearChance>
+	<apparelRequired>
+		<li>Apparel_MamaHighSocks</li>
+		<li>Apparel_MamaCorset</li>
+	</apparelRequired>
+	<backstoryFiltersOverride>
+		<li>
+			<categories>
+				<li>CarniMama_Colony</li>
+			</categories>
+		</li>
+	</backstoryFiltersOverride>
+</PawnKindDef>
+
+<PawnKindDef ParentName="CarniMamaColonist">
+	<defName>CarniMama_nun</defName>
+	<label>mama</label>
+	<apparelTags>
+		<li>mama_nun</li>
+	</apparelTags>
+</PawnKindDef>
+
+<PawnKindDef ParentName="CarniMamaColonist">
+	<defName>CarniMama_maid</defName>
+	<label>mama</label>
+	<apparelTags>
+		<li>mama_maid</li>
+	</apparelTags>
+</PawnKindDef>
+
+<PawnKindDef ParentName="CarniMamaColonist">
+	<defName>CarniMama_police</defName>
+	<label>mama</label>
+	<apparelTags>
+		<li>mama_police</li>
+	</apparelTags>
+</PawnKindDef>
+
+<PawnKindDef ParentName="CarniMamaColonist">
+	<defName>CarniMama_dr</defName>
+	<label>mama</label>
+	<apparelTags>
+		<li>mama_dr</li>
+	</apparelTags>
+</PawnKindDef>
+
+<!-- npcトレーダー -->
+<PawnKindDef ParentName="MamaPawnKindBase">
+	<defName>CarniMama_boss</defName>
+	<defaultFactionType>CarniNPCFaction</defaultFactionType>
+	<label>big mama</label>
+	<factionLeader>true</factionLeader>
+	<trader>true</trader>
+	<apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+	<invNutrition>3.55</invNutrition>
+	<apparelTags>
+		<li>mama_nun</li>
+	</apparelTags>
+	<humanPregnancyChance>0.75</humanPregnancyChance>
+	<backstoryFiltersOverride>
+		<li>
+			<categories>
+				<li>CarniMama_Colony</li>
+			</categories>
+		</li>
+	</backstoryFiltersOverride>
+</PawnKindDef>
+
+<!-- vatベース -->
+<PawnKindDef Name="VatMamaPawnKindBase" Abstract="True">
+	<race>Alien_CarniMama</race>
+	<useFactionXenotypes>false</useFactionXenotypes>
+	<apparelIgnoreSeasons>false</apparelIgnoreSeasons>
+	<backstoryCryptosleepCommonality>0</backstoryCryptosleepCommonality>
+	<combatPower>80</combatPower>
+	<initialWillRange>1~3</initialWillRange>
+	<initialResistanceRange>30~70</initialResistanceRange>
+	<techHediffsDisallowTags>
+		<li>PainCauser</li>
+	</techHediffsDisallowTags>
+		<xenotypeSet>
+			<xenotypeChances>
+				<Baseliner MayRequire="Ludeon.RimWorld.Biotech">999</Baseliner>
+			</xenotypeChances>
+		</xenotypeSet>
+	<!--<startingHediffs>
+		<li>
+			<def>Mama_Thorn</def>
+		</li>
+	</startingHediffs>-->
+	<backstoryFiltersOverride>
+		<li>
+			<categories>
+				<li>CarniMama_Vat</li>
+			</categories>
+		</li>
+	</backstoryFiltersOverride>
+</PawnKindDef>
+
+<!-- 戦闘員 -->
+<PawnKindDef ParentName="VatMamaPawnKindBase">
+	<defName>CarniMama_soldier</defName>
+	<defaultFactionType>CarniNPCFaction</defaultFactionType>
+	<label>combatant</label>
+	<apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+	<combatEnhancingDrugsChance>0.1</combatEnhancingDrugsChance>
+	<combatEnhancingDrugsCount>1~2</combatEnhancingDrugsCount>
+	<techHediffsChance>0.45</techHediffsChance>
+	<techHediffsMoney>2000~4800</techHediffsMoney>
+	<techHediffsTags>
+		<li>Advanced</li>
+		<li>AdvancedWeapon</li>
+	</techHediffsTags>
+	<chemicalAddictionChance>0.4</chemicalAddictionChance>
+	<weaponMoney>1010~4500</weaponMoney>
+	<weaponTags>
+		<li>SpacerGun</li>
+	</weaponTags>
+	<apparelRequired>
+		<li>Apparel_MamaArmorMet</li>
+		<li>Apparel_MamaArmor</li>
+		<li>Apparel_MamaZentai</li>
+	</apparelRequired>
+	<apparelTags>
+		<li>BeltDefensePop</li>
+	</apparelTags>
+	<startingHediffs>
+		<li>
+			<def>Mama_Thorn</def>
+		</li>
+	</startingHediffs>
+</PawnKindDef>
+
+<!-- 雑魚戦闘員 -->
+<PawnKindDef ParentName="VatMamaPawnKindBase">
+	<defName>CarniMama_lessersoldier</defName>
+	<defaultFactionType>CarniNPCFaction</defaultFactionType>
+	<label>lesser combatant</label>
+	<apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+	<combatEnhancingDrugsChance>0.05</combatEnhancingDrugsChance>
+	<combatEnhancingDrugsCount>1~2</combatEnhancingDrugsCount>
+	<techHediffsChance>0</techHediffsChance>
+	<chemicalAddictionChance>0.7</chemicalAddictionChance>
+	<weaponMoney>350~1000</weaponMoney>
+	<weaponTags>
+		<li>Gun</li>
+		<li>LongSword</li>
+		<li>MedievalMeleeAdvanced</li>
+	</weaponTags>
+	<apparelRequired>
+		<li>Apparel_MamaArmorMet</li>
+		<li>Apparel_MamaLeotard</li>
+		<li>Apparel_MamaZentai</li>
+	</apparelRequired>
+</PawnKindDef>
+
+<!--ちびっこ戦闘員 -->
+<PawnKindDef ParentName="VatMamaPawnKindBase">
+	<defName>CarniMama_kidsoldier</defName>
+	<defaultFactionType>CarniNPCFaction</defaultFactionType>
+	<label>child combatant</label>
+	<combatEnhancingDrugsChance>0.05</combatEnhancingDrugsChance>
+	<combatEnhancingDrugsCount>1~2</combatEnhancingDrugsCount>
+	<techHediffsChance>0</techHediffsChance>
+	<chemicalAddictionChance>0.25</chemicalAddictionChance>
+	<weaponMoney>350~1000</weaponMoney>
+	<weaponTags>
+		<li>Gun</li>
+		<li>LongSword</li>
+		<li>MedievalMeleeAdvanced</li>
+	</weaponTags>
+	<pawnGroupDevelopmentStage>Child</pawnGroupDevelopmentStage>
+	<minGenerationAge>4</minGenerationAge>
+	<maxGenerationAge>8</maxGenerationAge>
+	<apparelRequired>
+		<li>Apparel_MamaArmorMet</li>
+		<li>Apparel_MamaLeotard</li>
+		<li>Apparel_MamaZentai</li>
+	</apparelRequired>
+</PawnKindDef>
+
+<!-- Slave 奴隷ママ -->
+<PawnKindDef ParentName="MamaPawnKindBase">
+	<defName>CarniMama_slave</defName>
+	<label>sex slave</label>
+	<itemQuality>Poor</itemQuality>
+	<apparelTags>
+		<li>mama_slave</li>
+	</apparelTags>
+	<humanPregnancyChance>0.75</humanPregnancyChance>
+	<backstoryFiltersOverride>
+		<li>
+			<categories>
+				<li>CarniMama_Colony</li>
+			</categories>
+		</li>
+	</backstoryFiltersOverride>
+</PawnKindDef>
+
+<PawnKindDef ParentName="MamaPawnKindBase">
+	<defName>CarniMama_clothedslave</defName>
+	<label>sex slave</label>
+	<itemQuality>Poor</itemQuality>
+	<apparelRequired>
+		<li>Apparel_MamaZentaiMask</li>
+		<li>Apparel_MamaZentai</li>
+		<li>Apparel_MamaHarness</li>
+	</apparelRequired>
+	<backstoryFiltersOverride>
+		<li>
+			<categories>
+				<li>CarniMama_Colony</li>
+			</categories>
+		</li>
+	</backstoryFiltersOverride>
+</PawnKindDef>
+
+</Defs>

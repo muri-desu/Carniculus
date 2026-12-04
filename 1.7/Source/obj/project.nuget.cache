@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ybgQgZYq+Vs=",
+  "success": true,
+  "projectFilePath": "/Users/mshima/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Carniculus/1.7/Source/Carni_NoBabyThirst.csproj",
+  "expectedPackageFiles": [
+    "/Users/mshima/.nuget/packages/lib.harmony.ref/2.4.3/lib.harmony.ref.2.4.3.nupkg.sha512"
+  ],
+  "logs": []
+}

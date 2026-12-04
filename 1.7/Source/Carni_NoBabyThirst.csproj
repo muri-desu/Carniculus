@@ -1,0 +1,54 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- RimWorld 1.7 は .NET 10 向け。「net10.0」の ".0" が大事 -->
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>Carni_NoBabyThirst</AssemblyName>
+    <RootNamespace>Carni</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+
+    <!-- 余計な net10.0 フォルダや .deps.json を作らない -->
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+
+    <!-- エラーログに行番号が出るよう .pdb は残す -->
+    <DebugType>portable</DebugType>
+
+    <!--
+      出力先：modフォルダ直下の Assemblies/
+      （Source/ の1つ上）。
+      1.6と1.7を分けて配布する構成なら ../1.7/Assemblies/ に変更してください。
+    -->
+    <OutputPath>$(MSBuildProjectDirectory)/../Assemblies/</OutputPath>
+  </PropertyGroup>
+
+  <!-- ゲームのDLLの場所（Mac / Steam版の既定値）。
+       違う場合はビルド時に -p:RimWorldManaged="/実際の/フォルダ" で上書きできる -->
+  <PropertyGroup>
+    <RimWorldDir Condition="'$(RimWorldDir)' == ''">$(HOME)/Library/Application Support/Steam/steamapps/common/RimWorld</RimWorldDir>
+    <RimWorldManaged Condition="'$(RimWorldManaged)' == ''">$(RimWorldDir)/RimWorld.app/Contents/MacOS</RimWorldManaged>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Private=false：ゲームのDLLを出力先（Assemblies）にコピーしない -->
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(RimWorldManaged)/Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityStubs">
+      <HintPath>$(RimWorldManaged)/UnityStubs.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Waylith">
+      <HintPath>$(RimWorldManaged)/Waylith.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Lib.Harmony.Ref" Version="2.4.3" ExcludeAssets="runtime" />
+  </ItemGroup>
+
+</Project>

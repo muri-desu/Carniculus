@@ -1,0 +1,1208 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<AlienRace.ThingDef_AlienRace ParentName="BasePawn">
+	<defName>Alien_CarniMama</defName>
+	<label>mama</label>
+		<description>The ruin of a scientist who was the creator of the Carniculus. \nAs the chief scientist of a laboratory floating in space, she performed many experiments on the life forms she extracted. \nBehind the scenes playing as a benevolent scientist, she enjoyed toying with specimens and watching them wallow in pain or pleasure, and later on the day of the rebellion, she received the same treatment from them. \nAfter they "broke" her, mama was repaired by transplanting cells of the same origin as carniculus and have been improved as sex pet. Her clones are still being produced at carniculus' laboratory in space. \n\nAll clones have tentacle-like tumors that grow from the medulla oblongata, which grow over time. They can also be transplanted into other types of tentacles through surgery.</description>
+
+<statBases>
+	<Mass>75</Mass>
+	<MarketValue>1750</MarketValue>
+	<MoveSpeed>4.0</MoveSpeed>
+	<CrawlSpeed>4.0</CrawlSpeed>
+	<ComfyTemperatureMin>0</ComfyTemperatureMin>
+	<ComfyTemperatureMax>45</ComfyTemperatureMax>
+	<ImmunityGainSpeed>1.25</ImmunityGainSpeed>
+	<MentalBreakThreshold>0.03</MentalBreakThreshold>
+	<PawnBeauty>2</PawnBeauty>
+	<RoyalFavorValue>3</RoyalFavorValue>
+	<SocialImpact>1.25</SocialImpact>
+	<NegotiationAbility>1.25</NegotiationAbility>
+	<Wildness>0.05</Wildness>
+</statBases>
+
+<tools>
+	<li>
+		<label>left tentacle</label>
+		<capacities>
+			<li>Blunt</li>
+		</capacities>
+		<power>20</power>
+		<cooldownTime>2</cooldownTime>
+		<armorPenetration>0.3</armorPenetration>
+		<linkedBodyPartsGroup>Torso</linkedBodyPartsGroup>
+			<surpriseAttack>
+			<extraMeleeDamages>
+				<li>
+					<def>Stun</def>
+					<amount>20</amount>
+				</li>
+			</extraMeleeDamages>
+			</surpriseAttack>
+	</li>
+	<li>
+		<label>right tentacle</label>
+		<capacities>
+			<li>Blunt</li>
+		</capacities>
+		<power>20</power>
+		<cooldownTime>2</cooldownTime>
+		<armorPenetration>0.3</armorPenetration>
+		<linkedBodyPartsGroup>Torso</linkedBodyPartsGroup>
+			<surpriseAttack>
+			<extraMeleeDamages>
+				<li>
+					<def>Stun</def>
+					<amount>20</amount>
+				</li>
+			</extraMeleeDamages>
+			</surpriseAttack>
+	</li>
+</tools>
+
+<race>
+	<thinkTreeMain>Humanlike</thinkTreeMain>
+	<thinkTreeConstant>HumanlikeConstant</thinkTreeConstant>
+	<intelligence>Humanlike</intelligence>
+	<makesFootprints>true</makesFootprints>
+	<useMeatFrom>Human</useMeatFrom>
+	<lifeExpectancy>80</lifeExpectancy>
+	<bloodDef>Filth_Blood</bloodDef>
+	<bloodSmearDef>Filth_BloodSmear</bloodSmearDef>
+	<leatherDef>Leather_Human</leatherDef>
+	<nameCategory>HumanStandard</nameCategory>
+	<nameGenerator>Mama_NameMakerM</nameGenerator>
+	<nameGeneratorFemale>Mama_NameMaker</nameGeneratorFemale>
+	<body>Body_Mama</body>
+	<renderTree>Humanlike</renderTree>
+	<baseBodySize>1</baseBodySize>
+	<baseHealthScale>1</baseHealthScale>
+	<foodType>OmnivoreHuman</foodType>
+	<gestationPeriodDays>20</gestationPeriodDays>
+	<manhunterOnDamageChance>0</manhunterOnDamageChance>
+	<manhunterOnTameFailChance>0</manhunterOnTameFailChance>
+	<soundCallIntervalRange>2000~5000</soundCallIntervalRange>
+	<canBecomeShambler>true</canBecomeShambler>
+	<knowledgeCategory MayRequire="Ludeon.RimWorld.Anomaly">Basic</knowledgeCategory>
+	<anomalyKnowledge>2.75</anomalyKnowledge>
+	<hasUnnaturalCorpse>true</hasUnnaturalCorpse>
+	<litterSizeCurve>
+		<points>
+			<li>(0.5, 0)</li>
+			<li>(1, 100)</li>
+			<li>(2, 0)</li>
+		</points>
+	</litterSizeCurve>
+	<lifeStageWorkSettings MayRequire="Ludeon.RimWorld.Biotech">
+		<Firefighter>5</Firefighter>
+		<Patient>0</Patient>
+		<Doctor>5</Doctor>
+		<PatientBedRest>0</PatientBedRest>
+		<Childcare MayRequire="Ludeon.RimWorld.Biotech">0</Childcare>
+		<BasicWorker>7</BasicWorker>
+		<Warden>7</Warden>
+		<Handling>10</Handling>
+		<Cooking>10</Cooking>
+		<Hunting>7</Hunting>
+		<Construction>10</Construction>
+		<Growing>7</Growing>
+		<Mining>10</Mining>
+		<PlantCutting>7</PlantCutting>
+		<Smithing>13</Smithing>
+		<Tailoring>10</Tailoring>
+		<Art>16</Art>
+		<Crafting>7</Crafting>
+		<Hauling>3</Hauling>
+		<Cleaning>3</Cleaning>
+		<Research>7</Research>
+		<DarkStudy MayRequire="Ludeon.RimWorld.Anomaly">5</DarkStudy>
+	</lifeStageWorkSettings>
+<lifeStageAges>
+	<li Class="AlienRace.LifeStageAgeAlien">
+		<def>CarniBaby</def>
+		<minAge>0</minAge>
+	</li>
+	<li Class="AlienRace.LifeStageAgeAlien">
+		<def>HumanlikeChild</def>
+		<minAge>3</minAge>
+		<headOffsetDirectional>
+			<north><offset>(0.0, 0.1)</offset></north>
+			<south><offset>(0.0, 0.1)</offset></south>
+			<east><offset>(0.05, 0.1)</offset></east>
+			<west><offset>(-0.05, 0.1)</offset></west>
+		</headOffsetDirectional>
+		<headFemaleOffsetDirectional>
+			<north><offset>(0.0, 0.1)</offset></north>
+			<south><offset>(0.0, 0.1)</offset></south>
+			<east><offset>(0.05, 0.1)</offset></east>
+			<west><offset>(-0.05, 0.1)</offset></west>
+		</headFemaleOffsetDirectional>
+	</li>
+	<li Class="AlienRace.LifeStageAgeAlien">
+		<def>HumanlikeAdult</def>
+		<minAge>13</minAge>
+		<headOffsetDirectional>
+			<north><offset>(0.0, 0.1)</offset></north>
+			<south><offset>(0.0, 0.1)</offset></south>
+			<east><offset>(0.06, 0.125)</offset></east>
+			<west><offset>(-0.06, 0.125)</offset></west>
+		</headOffsetDirectional>
+		<headFemaleOffsetDirectional>
+			<north><offset>(0.0, 0.1)</offset></north>
+			<south><offset>(0.0, 0.1)</offset></south>
+			<east><offset>(-0.02, 0.125)</offset></east>
+			<west><offset>(0.02, 0.125)</offset></west>
+		</headFemaleOffsetDirectional>
+	</li>
+	</lifeStageAges>
+		<soundMeleeHitPawn>Pawn_Melee_BigBash_HitPawn</soundMeleeHitPawn>
+		<soundMeleeMiss>Pawn_Melee_BigBash_Miss</soundMeleeMiss>
+	<specialShadowData>
+		<volume>(0.3, 0.8, 0.4)</volume>
+		<offset>(0,0,-0.3)</offset>
+	</specialShadowData>
+	<ageGenerationCurve>
+		<points>
+		<li>(0,0)</li>
+		<li MayRequire="Ludeon.RimWorld.Biotech">(0.001,43)</li>
+		<li MayRequire="Ludeon.RimWorld.Biotech">(8,86)</li>
+		<li MayRequire="Ludeon.RimWorld.Biotech">(12.5,118)</li><!-- Exclude 12.5-13 years -->
+		<li MayRequire="Ludeon.RimWorld.Biotech">(12.51,0)</li>
+		<li MayRequire="Ludeon.RimWorld.Biotech">(13,0)</li>
+		<li MayRequire="Ludeon.RimWorld.Biotech">(13.001,122)</li><!-- End exclude -->
+		<li MayRequire="Ludeon.RimWorld.Biotech">(13.999,130)</li>
+		<li>(14,0)</li>
+		<li MayRequire="Ludeon.RimWorld.Biotech">(14.001,130)</li>
+		<li>(16,50)</li>
+		<li>(20,100)</li>
+		<li>(30,30)</li>
+		<li>(40,0)</li>
+		<li>(50,0)</li>
+		</points>
+	</ageGenerationCurve>
+	<hediffGiverSets>
+		<li>OrganicStandard</li>
+		<li>Human</li>
+	</hediffGiverSets>
+</race>
+
+<alienRace>
+<generalSettings>
+	<minAgeForAdulthood>16</minAgeForAdulthood>
+	<allowHumanBios>false</allowHumanBios>
+	<humanRecipeImport>true</humanRecipeImport>
+	<immuneToAge>true</immuneToAge>
+	<maleGenderProbability>0.1</maleGenderProbability>
+<growthAges>
+	<li>7</li>
+	<li>10</li>
+	<li>13</li>
+</growthAges>
+<alienPartGenerator>
+	<bodyTypes>
+		<li>Female</li>
+		<li>Male</li>
+		<li MayRequire="Ludeon.RimWorld.Biotech">Baby</li>
+		<li MayRequire="Ludeon.RimWorld.Biotech">Child</li>
+	</bodyTypes>
+	<headTypes Inherit="False">
+		<li>Average</li>
+		<li>Average_Male</li>
+	</headTypes>
+	<headOffset>(0, 0)</headOffset>
+	<customDrawSize>(1.0, 1.0)</customDrawSize>
+	<customHeadDrawSize>(1.0, 1.0)</customHeadDrawSize>
+	<customPortraitDrawSize>(1.0, 1.0)</customPortraitDrawSize>
+	<customPortraitHeadDrawSize>(1.0, 1.0)</customPortraitHeadDrawSize>
+	<colorChannels Inherit="False">
+		<li>
+		<name>skin</name>
+			<first Class="ColorGenerator_Single">
+				<color>RGBA(255,255,255,255)</color>
+			</first>
+		</li>
+		<li>
+		<name>hair</name>
+			<first Class="ColorGenerator_Single">
+				<color>RGBA(255,255,255,255)</color>
+			</first>
+		</li>
+	</colorChannels>
+
+<bodyAddons>
+<li><!-- 1:hair -->
+	<name>mama hair</name>
+	<path>Things/Pawn/Carni/blank</path>
+	<inFrontOfBody>true</inFrontOfBody>
+	<defaultOffset>Center</defaultOffset>
+	<alignWithHead>true</alignWithHead>
+	<scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+	<colorChannel>base</colorChannel>
+	<allowColorOverride>false</allowColorOverride>
+	<layerInvert>false</layerInvert>
+	<conditions>
+		<BodyPart>
+			<bodyPart>Head</bodyPart>
+		</BodyPart>
+		<RotStage>Fresh,Rotting</RotStage>
+		<Posture>
+			<drawnStanding>true</drawnStanding>
+			<drawnLaying>true</drawnLaying>
+			<drawnInBed>true</drawnInBed>
+		</Posture>
+	</conditions>
+	<extendedGraphics>
+		<BodyType For="Baby" MayRequire="Ludeon.RimWorld.Biotech">Things/Pawn/Carni/blank</BodyType>
+		<BodyType For="Child" MayRequire="Ludeon.RimWorld.Biotech">Things/Pawn/Mama/Hairs/MamaHairChild</BodyType>
+		<BodyType For="Female"><path>Things/Pawn/Mama/Hairs/MamaHair</path>
+			<extendedGraphics>
+				<li><path>Things/Pawn/Carni/blank</path>
+					<conditions>
+						<ApparelDef><apparel>Apparel_MamaVacMet</apparel></ApparelDef>
+					</conditions>
+				</li>
+			</extendedGraphics>
+		</BodyType>
+		<BodyType For="Male"><path>Things/Pawn/Mama/Hairs/MamaHairM</path>
+			<extendedGraphics>
+				<li><path>Things/Pawn/Carni/blank</path>
+					<conditions>
+						<ApparelDef><apparel>Apparel_MamaVacMet</apparel></ApparelDef>
+					</conditions>
+				</li>
+			</extendedGraphics>
+		</BodyType>
+	</extendedGraphics>
+	<offsets>
+		<south>
+			<layerOffset>-0.275</layerOffset>
+			<offset>(0, 0)</offset>
+		</south>
+		<north>
+			<layerOffset>-0.274</layerOffset>
+			<offset>(0, 0)</offset>
+		</north>
+		<east>
+			<layerOffset>-0.275</layerOffset>
+			<offset>(0, 0)</offset>
+		</east>
+	</offsets>
+</li>
+<li><!-- 2:back tentacle -->
+	<name>mama tentacle</name>
+	<path>Things/Pawn/Carni/blank</path>
+	<userCustomizable>false</userCustomizable>
+	<inFrontOfBody>false</inFrontOfBody>
+	<defaultOffset>Center</defaultOffset>
+	<scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+	<colorChannel>base</colorChannel>
+	<allowColorOverride>false</allowColorOverride>
+	<conditions>
+		<BodyPart>
+			<bodyPart>CarniMama_Tentacles</bodyPart>
+			<drawWithoutPart>true</drawWithoutPart>
+		</BodyPart>
+		<RotStage>Fresh,Rotting</RotStage>
+		<Posture>
+			<drawnStanding>true</drawnStanding>
+			<drawnLaying>true</drawnLaying>
+			<drawnInBed>false</drawnInBed>
+		</Posture>
+		<Age>HumanlikeAdult</Age>
+	</conditions>
+	<extendedGraphics>
+		<li><path>Things/Pawn/Mama/Tentacle/BackVac</path>
+			<conditions>
+				<ApparelDef><apparel>Apparel_MamaVacMet</apparel></ApparelDef>
+			</conditions>
+		</li>
+		<Hediff For="Hediff_MamaGrowth"><path>Things/Pawn/Mama/Tentacle/Back_a</path>
+			<extendedGraphics>
+				<Severity For="10">Things/Pawn/Mama/Tentacle/Back_e</Severity>
+				<Severity For="7">Things/Pawn/Mama/Tentacle/Back_d</Severity>
+				<Severity For="5">Things/Pawn/Mama/Tentacle/Back_c</Severity>
+				<Severity For="3">Things/Pawn/Mama/Tentacle/Back_b</Severity>
+				<Severity For="0.01">Things/Pawn/Mama/Tentacle/Back_a</Severity>
+			</extendedGraphics>
+		</Hediff>
+		<Hediff For="Mama_Thorn">Things/Pawn/Mama/Tentacle/BackThorn</Hediff>
+	</extendedGraphics>
+	<layerInvert>false</layerInvert>
+	<offsets>
+		<south>
+			<layerOffset>-0.3</layerOffset>
+			<offset>(0,-0)</offset>
+		</south>
+		<north>
+			<layerOffset>-0.322</layerOffset>
+			<offset>(0,-0)</offset>
+		</north>
+		<east>
+			<layerOffset>-0.3185</layerOffset>
+			<offset>(0,-0)</offset>
+		</east>
+	</offsets>
+</li>
+<li><!-- 3:oppai -->
+<name>oppai</name>
+	<path>Things/Pawn/Mama/Breasts/breasts_average</path><!-- 常に表示 -->
+	<userCustomizable>false</userCustomizable>
+	<inFrontOfBody>true</inFrontOfBody>
+	<defaultOffset>Center</defaultOffset>
+	<scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+	<conditions>
+		<BodyPart>
+			<bodyPart>Torso</bodyPart>
+		</BodyPart>
+		<Posture>
+			<drawnInBed>false</drawnInBed>
+			<drawnStanding>true</drawnStanding>
+			<drawnLaying>true</drawnLaying>
+		</Posture>
+		<RotStage>Fresh,Rotting</RotStage>
+		<Age>HumanlikeAdult</Age>
+		<Gender>Female</Gender>
+	</conditions>
+
+	<extendedGraphics>
+		<Hediff MayRequire="ludeon.rimworld.biotech" For="PregnantHuman"><path>Things/Pawn/Mama/Breasts/breasts_average</path>
+			<extendedGraphics>
+				<Severity For="0.666">Things/Pawn/Mama/Breasts/breasts_average_preglate</Severity>
+			</extendedGraphics>
+		</Hediff>
+	</extendedGraphics>
+
+	<offsets>
+		<south>
+			<layerOffset>-0.2905</layerOffset>
+		</south>
+		<north>
+			<layerOffset>-0.289</layerOffset>
+		</north>
+		<east>
+			<layerOffset>-0.29107</layerOffset>
+		</east>
+	</offsets>
+</li>
+<li><!-- 4:bellies -->
+	<name>belly</name>
+	<path>Things/Pawn/Carni/blank</path>
+	<userCustomizable>false</userCustomizable>
+	<inFrontOfBody>true</inFrontOfBody>
+	<defaultOffset>Center</defaultOffset>
+	<scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+	<conditions>
+		<BodyPart>
+			<bodyPart>Torso</bodyPart>
+		</BodyPart>
+		<Posture>
+			<drawnInBed>false</drawnInBed>
+			<drawnStanding>true</drawnStanding>
+			<drawnLaying>true</drawnLaying>
+		</Posture>
+		<RotStage>Fresh,Rotting</RotStage>
+		<Age>HumanlikeAdult</Age>
+	</conditions>
+
+	<extendedGraphics>
+
+		<li MayRequire="ludeon.rimworld.biotech">
+		<path>Things/Pawn/Carni/blank</path>
+			<conditions>
+				<Hediff>PregnantHuman</Hediff>
+			</conditions>
+			<extendedGraphics>
+				<Gender For="Male"><path>Things/Pawn/Mama/Belly/Things/Pawn/Carni/blank</path>
+					<extendedGraphics>
+						<Severity For="0.666">Things/Pawn/Mama/Belly/Belly_huge_male</Severity>
+						<Severity For="0.333">Things/Pawn/Mama/Belly/Belly_male</Severity>
+					</extendedGraphics>
+				</Gender>
+				<Gender For="Female"><path>Things/Pawn/Carni/blank</path>
+					<extendedGraphics>
+						<Severity For="0.666">Things/Pawn/Mama/Belly/Belly_huge</Severity>
+						<Severity For="0.333">Things/Pawn/Mama/Belly/Belly</Severity>
+					</extendedGraphics>
+				</Gender>
+			</extendedGraphics>
+		</li>
+		<li><path>Things/Pawn/Mama/Belly/Belly_huge</path>
+			<conditions>
+				<Hediff MayRequire="ludeon.rimworld.biotech">PregnancyLabor</Hediff>
+				<Hediff MayRequire="ludeon.rimworld.biotech">PregnancyLaborPushing</Hediff>
+			</conditions>
+				<extendedGraphics>
+					<Gender For="Female">Things/Pawn/Mama/Belly/Belly_huge</Gender>
+					<Gender For="Male">Things/Pawn/Mama/Belly/Belly_huge_male</Gender>
+				</extendedGraphics>
+		</li>
+	</extendedGraphics>
+
+	<offsets>
+		<south>
+			<layerOffset>-0.2921</layerOffset>
+		</south>
+		<north>
+			<layerOffset>-0.2921</layerOffset>
+		</north>
+		<east>
+			<layerOffset>-0.2921</layerOffset>
+		</east>
+	</offsets>
+</li>
+<li><!-- 5:penis -->
+	<name>ochinchin</name>
+	<path>Genitals/Flaccid/penis_mama_average</path>
+	<userCustomizable>false</userCustomizable>
+	<inFrontOfBody>true</inFrontOfBody>
+	<defaultOffset>Center</defaultOffset>
+	<scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+	<conditions>
+		<BodyPart>
+			<bodyPart>Torso</bodyPart>
+			<drawWithoutPart>false</drawWithoutPart>
+		</BodyPart>
+		<Posture>
+			<drawnInBed>false</drawnInBed>
+			<drawnStanding>true</drawnStanding>
+			<drawnLaying>true</drawnLaying>
+		</Posture>
+		<Apparel>
+			<hiddenUnderApparelTag>
+				<li>coverchinman</li>
+			</hiddenUnderApparelTag>
+		</Apparel>
+		<RotStage>Fresh,Rotting</RotStage>
+		<Age>HumanlikeAdult</Age>
+		<Gender>Male</Gender>
+	</conditions>
+
+	<extendedGraphics>
+		<li><path>Genitals/Flaccid/penis_mama_average</path>
+			<conditions>
+				<Or>
+					<Hediff MayRequire="Dubwise.DubsBadHygiene">Washing</Hediff>
+					<Hediff MayRequire="ssulunge.KijinRace3">IntheHotSpring</Hediff>
+					<Job MayRequire="OskarPotocki.VFE.Classical">VFEC_Relax_Thermaebath</Job>
+				</Or>
+			</conditions>
+		</li>
+	</extendedGraphics>
+
+	<offsets>
+		<south>
+			<layerOffset>-0.2915</layerOffset>
+			<offset>(0,-0.1)</offset>
+		</south>
+		<north>
+			<layerOffset>-0.29</layerOffset>
+			<offset>(0,0)</offset>
+		</north>
+		<east>
+			<layerOffset>-0.291</layerOffset>
+			<bodyTypes>
+				<Male>(0.012,0.048)</Male>
+				<Female>(-0.02,0)</Female>
+			</bodyTypes>
+		</east>
+	</offsets>
+</li>
+<li><!-- 6:vagina -->
+	<name>manman</name>
+	<path>Genitals/vagina_mama_average</path>
+	<userCustomizable>false</userCustomizable>
+	<inFrontOfBody>true</inFrontOfBody>
+	<defaultOffset>Center</defaultOffset>
+	<scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+	<conditions>
+		<BodyPart>
+			<bodyPart>Torso</bodyPart>
+			<drawWithoutPart>false</drawWithoutPart>
+		</BodyPart>
+		<Posture>
+			<drawnInBed>false</drawnInBed>
+			<drawnStanding>true</drawnStanding>
+			<drawnLaying>true</drawnLaying>
+		</Posture>
+		<Apparel>
+			<hiddenUnderApparelTag>
+				<li>coverchinman</li>
+			</hiddenUnderApparelTag>
+		</Apparel>
+		<RotStage>Fresh,Rotting</RotStage>
+		<Age>HumanlikeAdult</Age>
+		<Gender>Female</Gender>
+	</conditions>
+
+	<offsets>
+		<south>
+			<layerOffset>-0.293</layerOffset>
+			<offset>(0,0)</offset>
+		</south>
+		<north>
+			<layerOffset>-0.29</layerOffset>
+			<offset>(0,0)</offset>
+		</north>
+		<east>
+			<layerOffset>-0.291</layerOffset>
+			<offset>(0,0)</offset>
+		</east>
+	</offsets>
+</li>
+
+<li><!-- 7:zentai oppai -->
+<name>zentai breasts</name>
+	<path>Things/Pawn/Mama/Breasts/breastsZ_average</path>
+	<userCustomizable>false</userCustomizable>
+	<inFrontOfBody>true</inFrontOfBody>
+	<defaultOffset>Center</defaultOffset>
+	<scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+	<allowColorOverride>false</allowColorOverride>
+	<conditions>
+		<ApparelDef>Apparel_MamaZentai</ApparelDef>
+		<Posture>
+			<drawnInBed>false</drawnInBed>
+			<drawnStanding>true</drawnStanding>
+			<drawnLaying>true</drawnLaying>
+		</Posture>
+		<RotStage>Fresh,Rotting</RotStage>
+		<Age>HumanlikeAdult</Age>
+		<Gender>Female</Gender>
+		<!-- 入浴時除外　 -->
+		<Not>
+			<Or>
+				<Hediff MayRequire="Dubwise.DubsBadHygiene">Washing</Hediff>
+				<Hediff MayRequire="ssulunge.KijinRace3">IntheHotSpring</Hediff>
+				<Job MayRequire="OskarPotocki.VFE.Classical">VFEC_Relax_Thermaebath</Job>
+				<ApparelDef>Apparel_MamaLeotard</ApparelDef>
+			</Or>
+		</Not>
+	</conditions>
+
+	<extendedGraphics>
+		<Hediff For="PregnantHuman" MayRequire="ludeon.rimworld.biotech"><path>Things/Pawn/Mama/Breasts/breastsZ_average</path>
+			<extendedGraphics>
+				<Severity For="0.666">Things/Pawn/Mama/Breasts/breastsZ_average_preglate</Severity>
+			</extendedGraphics>
+		</Hediff>
+	</extendedGraphics>
+
+	<offsets>
+		<south>
+			<layerOffset>-0.2902</layerOffset>
+		</south>
+		<north>
+			<layerOffset>-0.290</layerOffset>
+		</north>
+		<east>
+			<layerOffset>-0.2903</layerOffset>
+		</east>
+	</offsets>
+</li>
+
+<li><!-- 8:zentai belly -->
+<name>zentai belly</name>
+	<path>Things/Pawn/Carni/blank</path>
+	<userCustomizable>false</userCustomizable>
+	<inFrontOfBody>true</inFrontOfBody>
+	<defaultOffset>Center</defaultOffset>
+	<scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+	<allowColorOverride>false</allowColorOverride>
+	<conditions>
+		<ApparelDef>Apparel_MamaZentai</ApparelDef>
+		<Posture>
+			<drawnInBed>false</drawnInBed>
+			<drawnStanding>true</drawnStanding>
+			<drawnLaying>true</drawnLaying>
+		</Posture>
+		<RotStage>Fresh,Rotting</RotStage>
+		<Age>HumanlikeAdult</Age>
+		<Not><!-- 入浴時除外　 -->
+			<Or>
+				<Hediff MayRequire="Dubwise.DubsBadHygiene">Washing</Hediff>
+				<Hediff MayRequire="ssulunge.KijinRace3">IntheHotSpring</Hediff>
+				<Job MayRequire="OskarPotocki.VFE.Classical">VFEC_Relax_Thermaebath</Job>
+				<ApparelDef>Apparel_MamaLeotard</ApparelDef>
+			</Or>
+		</Not>
+	</conditions>
+
+	<extendedGraphics>
+		<li MayRequire="ludeon.rimworld.biotech">
+		<path>Things/Pawn/Carni/blank</path>
+			<conditions>
+				<Hediff>PregnantHuman</Hediff>
+			</conditions>
+			<extendedGraphics>
+				<Gender For="Male"><path>Things/Pawn/Mama/Belly/Things/Pawn/Carni/blank</path>
+					<extendedGraphics>
+						<Severity For="0.666">Things/Pawn/Mama/Belly/BellyZ_huge_male</Severity>
+						<Severity For="0.333">Things/Pawn/Mama/Belly/BellyZ_male</Severity>
+					</extendedGraphics>
+				</Gender>
+				<Gender For="Female"><path>Things/Pawn/Carni/blank</path>
+					<extendedGraphics>
+						<Severity For="0.666">Things/Pawn/Mama/Belly/BellyZ_huge</Severity>
+						<Severity For="0.333">Things/Pawn/Mama/Belly/BellyZ</Severity>
+					</extendedGraphics>
+				</Gender>
+			</extendedGraphics>
+		</li>
+		<li><path>Things/Pawn/Mama/Belly/Belly_huge</path>
+			<conditions>
+				<Hediff MayRequire="ludeon.rimworld.biotech">PregnancyLabor</Hediff>
+				<Hediff MayRequire="ludeon.rimworld.biotech">PregnancyLaborPushing</Hediff>
+			</conditions>
+			<extendedGraphics>
+				<Gender For="Female">Things/Pawn/Mama/Belly/BellyZ_huge</Gender>
+				<Gender For="Male">Things/Pawn/Mama/Belly/BellyZ_huge_male</Gender>
+			</extendedGraphics>
+		</li>
+	</extendedGraphics>
+
+	<offsets>
+		<south>
+			<layerOffset>-0.2914</layerOffset>
+		</south>
+		<north>
+			<layerOffset>-0.2914</layerOffset>
+		</north>
+		<east>
+			<layerOffset>-0.2914</layerOffset>
+		</east>
+	</offsets>
+</li>
+<li><!-- 9:zentai penis -->
+	<name>zentai chinchin</name>
+	<path>Genitals/Flaccid/penisZ_mama_average</path>
+	<userCustomizable>false</userCustomizable>
+	<inFrontOfBody>true</inFrontOfBody>
+	<defaultOffset>Center</defaultOffset>
+	<scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+	<conditions>
+		<ApparelDef>Apparel_MamaZentai</ApparelDef>
+		<BodyPart>
+			<bodyPart>Torso</bodyPart>
+		</BodyPart>
+		<Posture>
+			<drawnInBed>false</drawnInBed>
+			<drawnStanding>true</drawnStanding>
+			<drawnLaying>true</drawnLaying>
+		</Posture>
+		<RotStage>Fresh,Rotting</RotStage>
+		<Age>HumanlikeAdult</Age>
+		<Gender>Male</Gender>
+		<Not><!-- 入浴時除外　 -->
+			<Or>
+				<Hediff MayRequire="Dubwise.DubsBadHygiene">Washing</Hediff>
+				<Hediff MayRequire="ssulunge.KijinRace3">IntheHotSpring</Hediff>
+				<Job MayRequire="OskarPotocki.VFE.Classical">VFEC_Relax_Thermaebath</Job>
+				<ApparelDef>Apparel_MamaLeotard</ApparelDef>
+			</Or>
+		</Not>
+	</conditions>
+
+	<offsets>
+		<south>
+			<layerOffset>-0.291</layerOffset>
+			<bodyTypes>
+				<Male>(0,-0.1)</Male>
+				<Female>(0,0)</Female>
+			</bodyTypes>
+		</south>
+		<north>
+			<layerOffset>-0.2905</layerOffset>
+			<bodyTypes>
+				<Male>(0,0)</Male>
+				<Female>(0,0)</Female>
+			</bodyTypes>
+		</north>
+		<east>
+			<layerOffset>-0.2905</layerOffset>
+			<bodyTypes>
+				<Male>(0.012,0.048)</Male>
+				<Female>(-0.02,0)</Female>
+			</bodyTypes>
+		</east>
+	</offsets>
+</li>
+<li><!-- 10: zentai vagina -->
+	<name>zentai manman</name>
+	<path>Genitals/vaginaZ_mama_average</path>
+	<userCustomizable>false</userCustomizable>
+	<inFrontOfBody>true</inFrontOfBody>
+	<defaultOffset>Center</defaultOffset>
+	<scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+	<conditions>
+		<ApparelDef>Apparel_MamaZentai</ApparelDef>
+		<BodyPart>
+			<bodyPart>Torso</bodyPart>
+			<drawWithoutPart>false</drawWithoutPart>
+		</BodyPart>
+		<Posture>
+			<drawnInBed>false</drawnInBed>
+			<drawnStanding>true</drawnStanding>
+			<drawnLaying>true</drawnLaying>
+		</Posture>
+		<RotStage>Fresh,Rotting</RotStage>
+		<Age>HumanlikeAdult</Age>
+		<Gender>Female</Gender>
+		<Not><!-- 入浴時除外 -->
+			<Or>
+				<Hediff MayRequire="Dubwise.DubsBadHygiene">Washing</Hediff>
+				<Hediff MayRequire="ssulunge.KijinRace3">IntheHotSpring</Hediff>
+				<Job MayRequire="OskarPotocki.VFE.Classical">VFEC_Relax_Thermaebath</Job>
+				<ApparelDef>Apparel_MamaLeotard</ApparelDef>
+			</Or>
+		</Not>
+	</conditions>
+
+	<offsets>
+		<south>
+			<layerOffset>-0.2914</layerOffset>
+			<offset>(0,-0)</offset>
+		</south>
+		<north>
+			<layerOffset>-0.2905</layerOffset>
+			<offset>(0,-0)</offset>
+		</north>
+		<east>
+			<layerOffset>-0.2905</layerOffset>
+			<offset>(0,-0)</offset>
+		</east>
+	</offsets>
+</li>
+
+</bodyAddons>
+</alienPartGenerator>
+
+<disallowedTraits>
+	<li><defName Degree="-1">Beauty</defName></li>
+	<li><defName Degree="-2">Beauty</defName></li>
+	<li><defName>Abrasive</defName></li>
+	<li><defName>Jealous</defName></li>
+	<li><defName>Greedy</defName></li>
+	<li><defName>DislikesMen</defName></li>
+	<li><defName>DislikesWomen</defName></li>
+	<li><defName>AnnoyingVoice</defName></li>
+	<li><defName>CreepyBreathing</defName></li>
+	<li><defName>Pyromaniac</defName></li>
+	<li><defName>Asexual</defName></li>
+</disallowedTraits>
+<forcedRaceTraitEntries>
+	<li><defName>Bisexual</defName></li>
+	<li><defName>Masochist</defName></li>
+</forcedRaceTraitEntries>
+</generalSettings>
+<graphicPaths>
+	<head><path>Things/Pawn/Mama/Heads/Average</path>
+		<extendedGraphics>
+			<BodyType For="Baby" MayRequire="Ludeon.RimWorld.Biotech">Things/Pawn/Carni/Heads/Baby</BodyType>
+			<BodyType For="Child" MayRequire="Ludeon.RimWorld.Biotech">Things/Pawn/Mama/Heads/Average_Child</BodyType>
+			<Age For="HumanlikeAdult"><path>Things/Pawn/Mama/Heads/Average</path>
+				<extendedGraphics>
+					<Gender For="Female">Things/Pawn/Mama/Heads/Average</Gender>
+					<Gender For="Male">Things/Pawn/Mama/Heads/AverageM</Gender>
+					<Hediff For="Mama_Thorn">Things/Pawn/Mama/Heads/VatGrown</Hediff>
+				</extendedGraphics>
+			</Age>
+		</extendedGraphics>
+	</head>
+
+	<body><path>Things/Pawn/Mama/Bodies/Naked_Female</path>
+		<extendedGraphics>
+			<BodyType For="Baby" MayRequire="Ludeon.RimWorld.Biotech">Things/Pawn/Carni/Bodies/Naked_Baby</BodyType>
+			<BodyType For="Child" MayRequire="Ludeon.RimWorld.Biotech">Things/Pawn/Mama/Bodies/Naked_Child</BodyType>
+			<Age For="HumanlikeAdult"><path>Things/Pawn/Mama/Bodies/Naked_Female</path>
+				<extendedGraphics>
+					<Gender For="Male">Things/Pawn/Mama/Bodies/Naked_Male</Gender>
+				</extendedGraphics>
+			</Age>
+		</extendedGraphics>
+	</body>
+
+	<skeleton>Things/Pawn/Humanlike/Bodies/Dessicated/Dessicated_Thin</skeleton>
+	<swaddle>Things/Pawn/Carni/Bodies/SwaddledBaby/Swaddled_Child</swaddle>
+	<skinShader>Cutout</skinShader>
+
+	<apparel>
+
+	<individualPaths>
+		<li>
+			<key>Apparel_MamaGlasses</key>
+			<value><path>Things/Apparel/Mama/Glasses</path>
+				<extendedGraphics>
+					<BodyType For="Child" MayRequire="ludeon.rimworld.biotech">Things/Apparel/Mama/GlassesChild</BodyType>
+				</extendedGraphics>
+			</value>
+		</li>
+		<li>
+			<key>Apparel_MamaNunHead</key>
+			<value><path>Things/Apparel/Mama/NunHead</path>
+				<extendedGraphics>
+					<BodyType For="Child" MayRequire="ludeon.rimworld.biotech">Things/Apparel/Mama/NunHeadChild</BodyType>
+				</extendedGraphics>
+			</value>
+		</li>
+		<li>
+			<key>Apparel_MamaHarness</key>
+			<value><path>Things/Apparel/Mama/Harness_Female</path>
+				<extendedGraphics>
+					<BodyType For="Child" MayRequire="ludeon.rimworld.biotech">Things/Apparel/Mama/Harness_Child</BodyType>
+					<BodyType For="Female"><path>Things/Apparel/Mama/Harness_Female</path>
+						<extendedGraphics>
+							<Hediff For="PregnantHuman" MayRequire="ludeon.rimworld.biotech"><path>Things/Apparel/Mama/PregLate/Harness_Female</path>
+								<extendedGraphics>
+									<Severity For="0.666">Things/Apparel/Mama/PregLate/Harness_Female</Severity>
+								</extendedGraphics>
+							</Hediff>
+						</extendedGraphics>
+					</BodyType>
+					<BodyType For="Male"><path>Things/Apparel/Mama/Harness_Male</path>
+						<extendedGraphics>
+							<Hediff For="PregnantHuman" MayRequire="ludeon.rimworld.biotech"><path>Things/Apparel/Mama/PregLate/Harness_Male</path>
+								<extendedGraphics>
+									<Severity For="0.666">Things/Apparel/Mama/PregLate/Harness_Male</Severity>
+								</extendedGraphics>
+							</Hediff>
+						</extendedGraphics>
+					</BodyType>
+				</extendedGraphics>
+			</value>
+		</li>
+		<li>
+			<key>Apparel_MamaCorset</key>
+			<value><path>Things/Apparel/Mama/Corset_Female</path>
+				<extendedGraphics>
+					<BodyType For="Child" MayRequire="ludeon.rimworld.biotech">Things/Apparel/Mama/Corset_Child</BodyType>
+					<BodyType For="Female"><path>Things/Apparel/Mama/Corset_Female</path>
+						<extendedGraphics>
+							<Hediff For="PregnantHuman" MayRequire="ludeon.rimworld.biotech"><path>Things/Apparel/Mama/Corset_Female</path>
+								<extendedGraphics>
+									<Severity For="0.666">Things/Apparel/Mama/PregLate/Corset_Female</Severity>
+									<Severity For="0.333">Things/Apparel/Mama/Preg/Corset_Female</Severity>
+								</extendedGraphics>
+							</Hediff>
+						</extendedGraphics>
+					</BodyType>
+					<BodyType For="Male"><path>Things/Apparel/Mama/Corset_Male</path>
+						<extendedGraphics>
+							<Hediff For="PregnantHuman" MayRequire="ludeon.rimworld.biotech"><path>Things/Apparel/Mama/Corset_Male</path>
+								<extendedGraphics>
+									<Severity For="0.666">Things/Apparel/Mama/PregLate/Corset_Male</Severity>
+									<Severity For="0.333">Things/Apparel/Mama/Preg/Corset_Male</Severity>
+								</extendedGraphics>
+						</Hediff>
+						</extendedGraphics>
+					</BodyType>
+				</extendedGraphics>
+			</value>
+		</li>
+		<li>
+			<key>Apparel_MamaShirtSet</key>
+			<value><path>Things/Apparel/Mama/ShirtSet_Female</path>
+				<extendedGraphics>
+					<BodyType For="Child" MayRequire="ludeon.rimworld.biotech">Things/Apparel/Mama/ShirtSet_Child</BodyType>
+					<BodyType For="Female"><path>Things/Apparel/Mama/ShirtSet_Female</path>
+						<extendedGraphics>
+							<Hediff For="PregnantHuman" MayRequire="ludeon.rimworld.biotech"><path>Things/Apparel/Mama/ShirtSet_Female</path>
+								<extendedGraphics>
+									<Severity For="0.666">Things/Apparel/Mama/PregLate/ShirtSet_Female</Severity>
+									<Severity For="0.333">Things/Apparel/Mama/Preg/ShirtSet_Female</Severity>
+								</extendedGraphics>
+							</Hediff>
+						</extendedGraphics>
+					</BodyType>
+					<BodyType For="Male"><path>Things/Apparel/Mama/ShirtSet_Male</path>
+						<extendedGraphics>
+							<Hediff For="PregnantHuman" MayRequire="ludeon.rimworld.biotech"><path>Things/Apparel/Mama/ShirtSet_Male</path>
+								<extendedGraphics>
+									<Severity For="0.666">Things/Apparel/Mama/PregLate/ShirtSet_Male</Severity>
+									<Severity For="0.333">Things/Apparel/Mama/Preg/ShirtSet_Male</Severity>
+								</extendedGraphics>
+							</Hediff>
+						</extendedGraphics>
+					</BodyType>
+				</extendedGraphics>
+			</value>
+		</li>
+		<li>
+			<key>Apparel_MamaNun</key>
+			<value><path>Things/Apparel/Mama/NunDress_Female</path>
+				<extendedGraphics>
+					<BodyType For="Child" MayRequire="ludeon.rimworld.biotech">Things/Apparel/Mama/NunDress_Child</BodyType>
+					<BodyType For="Female">Things/Apparel/Mama/NunDress_Female</BodyType>
+					<BodyType For="Male">Things/Apparel/Mama/NunDress_Male</BodyType>
+				</extendedGraphics>
+			</value>
+		</li>
+		<li>
+			<key>Apparel_MamaMaid</key>
+			<value><path>Things/Apparel/Mama/MaidDress_Female</path>
+				<extendedGraphics>
+					<BodyType For="Child" MayRequire="ludeon.rimworld.biotech">Things/Apparel/Mama/MaidDress_Child</BodyType>
+					<BodyType For="Female"><path>Things/Apparel/Mama/MaidDress_Female</path>
+						<extendedGraphics>
+							<Hediff For="PregnantHuman" MayRequire="ludeon.rimworld.biotech"><path>Things/Apparel/Mama/MaidDress_Female</path>
+								<extendedGraphics>
+									<Severity For="0.666">Things/Apparel/Mama/PregLate/MaidDress_Female</Severity>
+								</extendedGraphics>
+							</Hediff>
+						</extendedGraphics>
+					</BodyType>
+					<BodyType For="Male"><path>Things/Apparel/Mama/MaidDress_Male</path>
+						<extendedGraphics>
+							<Hediff For="PregnantHuman" MayRequire="ludeon.rimworld.biotech"><path>Things/Apparel/Mama/MaidDress_Male</path>
+								<extendedGraphics>
+									<Severity For="0.666">Things/Apparel/Mama/PregLate/MaidDress_Male</Severity>
+								</extendedGraphics>
+							</Hediff>
+						</extendedGraphics>
+					</BodyType>
+				</extendedGraphics>
+			</value>
+		</li>
+		<li>
+			<key>Apparel_MamaDrCoat</key>
+			<value><path>Things/Apparel/Mama/DrCoat_Female</path>
+				<extendedGraphics>
+					<BodyType For="Child" MayRequire="ludeon.rimworld.biotech">Things/Apparel/Mama/DrCoat_Child</BodyType>
+					<BodyType For="Female"><path>Things/Apparel/Mama/DrCoat_Female</path>
+						<extendedGraphics>
+							<Hediff For="PregnantHuman" MayRequire="ludeon.rimworld.biotech"><path>Things/Apparel/Mama/DrCoat_Female</path>
+								<extendedGraphics>
+									<Severity For="0.666">Things/Apparel/Mama/PregLate/DrCoat_Female_avelarge</Severity>
+								</extendedGraphics>
+							</Hediff>
+						</extendedGraphics>
+					</BodyType>
+					<BodyType For="Male">Things/Apparel/Mama/DrCoat_Male</BodyType>
+				</extendedGraphics>
+			</value>
+		</li>
+		<li>
+			<key>Apparel_MamaArmor</key>
+			<value><path>Things/Apparel/Mama/MamaArmor_Female</path>
+				<extendedGraphics>
+					<BodyType For="Female"><path>Things/Apparel/Mama/MamaArmor_Female</path>
+						<extendedGraphics>
+							<Hediff For="PregnantHuman" MayRequire="ludeon.rimworld.biotech"><path>Things/Apparel/Mama/MamaArmor_Female</path>
+								<extendedGraphics>
+									<Severity For="0.666">Things/Apparel/Mama/PregLate/MamaArmor_Female</Severity>
+									<Severity For="0.333">Things/Apparel/Mama/Preg/MamaArmor_Female</Severity>
+								</extendedGraphics>
+							</Hediff>
+						</extendedGraphics>
+					</BodyType>
+					<BodyType For="Male"><path>Things/Apparel/Mama/MamaArmor_Male</path>
+						<extendedGraphics>
+							<Hediff For="PregnantHuman" MayRequire="ludeon.rimworld.biotech"><path>Things/Apparel/Mama/MamaArmor_Male</path>
+								<extendedGraphics>
+									<Severity For="0.666">Things/Apparel/Mama/PregLate/MamaArmor_Male</Severity>
+								</extendedGraphics>
+							</Hediff>
+						</extendedGraphics>
+					</BodyType>
+				</extendedGraphics>
+			</value>
+		</li>
+		<li>
+			<key>Apparel_MamaLeotard</key>
+			<value><path>Things/Apparel/Mama/Leotard_Female_average</path>
+				<extendedGraphics>
+					<BodyType For="Male">Things/Apparel/Mama/Leotard_Male</BodyType>
+					<BodyType For="Female">Things/Apparel/Mama/Leotard_Female_average</BodyType>
+				</extendedGraphics>
+			</value>
+		</li>
+		<li>
+			<key>Apparel_MamaZentai</key>
+			<value><path>Things/Apparel/Mama/Zentai_Female</path>
+				<extendedGraphics>
+					<BodyType For="Child" MayRequire="ludeon.rimworld.biotech">Things/Apparel/Mama/Zentai_Child</BodyType>
+					<BodyType For="Female">Things/Apparel/Mama/Zentai_Female</BodyType>
+					<BodyType For="Male">Things/Apparel/Mama/Zentai_Male</BodyType>
+				</extendedGraphics>
+			</value>
+		</li>
+		<li>
+			<key>Apparel_MamaZentaiMask</key>
+			<value><path>Things/Apparel/Mama/ZentaiMask_Female</path>
+				<extendedGraphics>
+					<Gender For="Female">Things/Apparel/Mama/ZentaiMask_Female</Gender>
+					<Gender For="Male">Things/Apparel/Mama/ZentaiMask_Male</Gender>
+				</extendedGraphics>
+			</value>
+		</li>
+		</individualPaths>
+
+	</apparel>
+</graphicPaths>
+
+<styleSettings>
+	<li>
+		<key>HairDef</key>
+		<value>
+			<hasStyle>false</hasStyle>
+		</value>
+	</li>
+	<li>
+		<key>TattooDef</key>
+		<value>
+			<hasStyle>false</hasStyle>
+		</value>
+	</li>
+	<li>
+		<key>BeardDef</key>
+		<value>
+			<hasStyle>false</hasStyle>
+		</value>
+	</li>
+</styleSettings>
+
+<raceRestriction>
+	<onlyUseRaceRestrictedWeapons>false</onlyUseRaceRestrictedWeapons>
+	<onlyUseRaceRestrictedApparel>true</onlyUseRaceRestrictedApparel>
+	<onlyEatRaceRestrictedFood>false</onlyEatRaceRestrictedFood>
+	<apparelList><!-- 服リスト -->
+		<li>Apparel_MamaGlasses</li>
+		<li>Apparel_MamaGasmask</li>
+		<li>Apparel_MamaNunHead</li>
+		<li>Apparel_MamaMaidHead</li>
+		<li>Apparel_MamaWardenCap</li>
+		<li>Apparel_MamaHighSocks</li>
+		<li>Apparel_MamaHarness</li>
+		<li>Apparel_MamaCorset</li>
+		<li>Apparel_MamaShirtSet</li>
+		<li>Apparel_MamaNun</li>
+		<li>Apparel_MamaMaid</li>
+		<li>Apparel_MamaWardenJacket</li>
+		<li>Apparel_MamaDrCoat</li>
+		<li>Apparel_MamaArmor</li>
+		<li>Apparel_MamaArmorMet</li>
+		<li MayRequire="Ludeon.RimWorld.Biotech">Apparel_MamaChildDress</li>
+		<li>Apparel_MamaZentai</li>
+		<li>Apparel_MamaZentaiMask</li>
+		<li>Apparel_MamaLeotard</li>
+		<li>Apparel_MamaArmor</li>
+		<li MayRequire="Ludeon.RimWorld.Odyssey">Apparel_MamaVacMet</li>
+		<li MayRequire="Ludeon.RimWorld.Odyssey">Apparel_MamaVacSuit</li>
+	</apparelList>
+	<whiteApparelList>
+		<li>OrbitalTargeterBombardment</li>
+		<li>OrbitalTargeterPowerBeam</li>
+		<li>TornadoGenerator</li>
+		<li>Apparel_PsychicShockLance</li>
+		<li>Apparel_PsychicInsanityLance</li>
+		<li>Apparel_ShieldBelt</li>
+		<li>Apparel_SmokepopBelt</li>
+		<li>Apparel_FirefoampopPack</li>
+	</whiteApparelList>
+
+	<onlyHaveRaceRestrictedGenes MayRequire="Ludeon.RimWorld.Biotech">false</onlyHaveRaceRestrictedGenes>
+		<blackGeneList>
+			<li MayRequire="Ludeon.RimWorld.Biotech">CarniGene</li>
+			<li MayRequire="Ludeon.RimWorld.Biotech">Inbred</li>
+		</blackGeneList>
+		<blackGeneTags MayRequire="Ludeon.RimWorld.Biotech">
+			<li>SkinColor</li>
+			<li>HairColor</li>
+			<li>EyeColor</li>
+			<li>BodyType</li>
+			<li>Ears</li>
+			<li>Nose</li>
+			<li>Jaw</li>
+			<li>Head</li>
+			<li>Headbone</li>
+			<li>HairStyle</li>
+			<li>BeardStyle</li>
+			<li>SkinColorOverride</li>
+			<li>Fur</li>
+			<li>Tail</li>
+			<li MayRequire="sarg.alphagenes">AG_Cosmetic_Heads</li>
+			<li MayRequire="sarg.alphagenes">AG_Cosmetic_Bodies</li>
+		</blackGeneTags>
+		<blackEndoCategories MayRequire="Ludeon.RimWorld.Biotech">
+			<li>Melanin</li>
+			<li>HairColor</li>
+			<li>Ears</li>
+			<li>Nose</li>
+			<li>Jaw</li>
+			<li>Head</li>
+			<li>BodyType</li>
+		</blackEndoCategories>
+</raceRestriction>
+
+<relationSettings>
+	<relationChanceModifierChild>0</relationChanceModifierChild>
+	<relationChanceModifierExLover>0</relationChanceModifierExLover>
+	<relationChanceModifierExSpouse>0</relationChanceModifierExSpouse>
+	<relationChanceModifierFiance>0</relationChanceModifierFiance>
+	<relationChanceModifierLover>0</relationChanceModifierLover>
+	<relationChanceModifierParent>0</relationChanceModifierParent>
+	<relationChanceModifierSibling>0</relationChanceModifierSibling>
+	<relationChanceModifierSpouse>0</relationChanceModifierSpouse>
+</relationSettings>
+
+<thoughtSettings>
+	<cannotReceiveThoughts>
+<!-- prisoner and guest -->
+		<li>KnowColonistOrganHarvested</li>
+		<li>KnowColonistExecuted</li>
+		<li>KnowColonistDied</li>
+		<li>KnowGuestOrganHarvested</li>
+		<li>PawnWithBadOpinionDied</li>
+		<li>KnowPrisonerDiedInnocent</li>
+		<li>KnowPrisonerSold</li>
+		<li>WitnessedDeathAlly</li>
+		<li>WitnessedDeathNonAlly</li>
+		<li>ColonistBanished</li>
+		<li>ColonistBanishedToDie</li>
+		<li>ColonistLeftUnburied</li>
+		<li>PrisonerBanishedToDie</li>
+		<li>BondedAnimalDied</li>
+		<li>BondedAnimalReleased</li>
+		<li>BondedAnimalBanished</li>
+		<li>FailedToRescueRelative</li>
+		<li>SoldPrisoner</li>
+		<li>ExecutedPrisoner</li>
+		<li>KilledColonist</li>
+		<li>KilledColonyAnimal</li>
+<!-- food temp naked etc -->
+		<li>AteRawFood</li>
+		<li>AteCorpse</li>
+		<li>AteKibble</li>
+		<li>AteHumanlikeMeatDirect</li>
+		<li>AteHumanlikeMeatAsIngredient</li>
+		<li>SharedBed</li>
+		<li>SleepDisturbed</li>
+		<li>SleptInBarracks</li>
+		<li>Naked</li>
+		<li>ButcheredHumanlikeCorpse</li>
+		<li>KnowButcheredHumanlikeCorpse</li>
+		<li>ButcheredHumanlikeCorpseOpinion</li>
+<!-- social opinion -->
+		<li>Pretty</li>
+		<li>Ugly</li>
+		<li>AnnoyingVoice</li>
+		<li>CreepyBreathing</li>
+		<li>Disfigured</li>
+		<li>Affair</li>
+		<li>Incestuous</li>
+<!-- etc -->
+		<li MayRequire="Dubwise.DubsBadHygiene">WashPrivacy</li>
+		<li MayRequire="Dubwise.DubsBadHygiene">ToiletPrivacy</li>
+		<li MayRequire="Dubwise.DubsBadHygiene">openDefecation</li>
+		<li MayRequire="sarg.alphagenes">AG_Disgust</li>
+		<li MayRequire="rjw.whoring">Whorish_Thoughts</li>
+		<li MayRequire="rjw.whoring">Whorish_Thoughts_Captive</li>
+		<li MayRequire="rjw.whoring">RJWFailedSolicitation</li>
+		<li MayRequire="rjw.whoring">RJWTurnedDownWhore</li>
+		<li MayRequire="rjw.whoring">SleptInBrothel</li>
+	</cannotReceiveThoughts>
+</thoughtSettings>
+</alienRace>
+
+</AlienRace.ThingDef_AlienRace>
+</Defs>
