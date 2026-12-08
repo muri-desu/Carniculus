@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Carni_NoBabyThirst")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d4deed2a5824ea73b1f498970d9b347b7e3a5432")]
 [assembly: System.Reflection.AssemblyProductAttribute("Carni_NoBabyThirst")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Carni_NoBabyThirst")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

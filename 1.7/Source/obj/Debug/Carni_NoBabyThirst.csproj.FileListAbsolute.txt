@@ -9,3 +9,4 @@
 /Users/mshima/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Carniculus/1.7/Source/obj/Debug/refint/Carni_NoBabyThirst.dll
 /Users/mshima/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Carniculus/1.7/Source/obj/Debug/Carni_NoBabyThirst.pdb
 /Users/mshima/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Carniculus/1.7/Source/obj/Debug/ref/Carni_NoBabyThirst.dll
+/Users/mshima/Library/Application Support/Steam/steamapps/common/RimWorld/Mods/Carniculus/1.7/Source/obj/Debug/Carni_NoBabyThirst.sourcelink.json
